@@ -32,7 +32,7 @@ public class FeignError implements ErrorDecoder {
             case 400:
                 return new IllegalArgumentException("Erro: " + menssagem);
             default:
-                return new BusinessExeption("Erro: " + menssagem);
+                return new BusinessExeption("Erro:  " + menssagem);
         }
     }
 
